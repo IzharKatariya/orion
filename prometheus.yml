@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "orion"
+    static_configs:
+      - targets: ["api:8000"]
+    metrics_path: "/metrics"
+    # if the API is slow under load, give prometheus more time before it marks the scrape failed
+    scrape_timeout: 10s

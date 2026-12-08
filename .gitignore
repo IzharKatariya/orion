@@ -1,0 +1,17 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+orion_trulens.db
+*.db
+.DS_Store
+fix_*.py
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+evals/latest_results.json
